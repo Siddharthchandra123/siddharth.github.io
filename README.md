@@ -20,7 +20,7 @@ Open http://localhost:8000 in a browser. You can also open `index.html` directly
 
 - Editorial cream/forest palette and persistent light/dark mode.
 - Responsive navigation, scroll progress and keyboard-accessible global search (Ctrl/Cmd+K).
-- 13 projects, category filters, text search and architecture/details dialogs.
+- 16 projects, category filters, text search and architecture/details dialogs.
 - AMD recognition spotlight, leadership timeline, existing badge verification links and certificate gallery with full-image previews.
 - Three newly drafted technical explainers, contact copying and downloadable vCard.
 - No background particle animation, dead placeholder URLs or external font dependencies.
@@ -32,3 +32,19 @@ Open http://localhost:8000 in a browser. You can also open `index.html` directly
 - Existing IBM/Databricks verification links and supplied certificate images are retained. Original PDF documents are preserved in `certificates/` but not publicly linked in the interface; inspect all certificate files for private data before uploading.
 - Only known repository links are included. Add actual repository/demo links as available. No placeholder live demos or fabricated metrics are included.
 - `style.css` defines the responsive design and theme tokens; `script.js` implements the interactive features.
+
+## V3 technical portfolio
+
+- Includes AI Chikitsalya, Adaptive Rover, and Database Migration Tool, with expanded AgroAI and the other existing projects.
+- Every project includes 10–13 total points, separated into implementation/project highlights and engineering concepts & trade-offs. The latter are discussion topics, not assertions of completed work.
+- Recognition, leadership and certification entries follow the latest user-provided wording. Check the AMD prize, rankings and certification status before public use. No unprovided medical accuracy or test-query count was inserted.
+- Project-specific implementation claims are based on the supplied portfolio descriptions and prior project updates, not an audit of all source repositories. Review the case studies before publication.
+
+## V4 — credential center
+
+- Adds all 11 digital badges in the supplied December 2026 screenshot and retains the existing Databricks badge (12 directory entries total). Deloitte is listed separately as a job simulation, not counted as a badge.
+- AMD ROCm Certified Associate and McKinsey.org Forward are featured, with the two supplied Credly links mapped to their confirmed page titles. Existing IBM and Databricks URLs are retained. Eight badges have no supplied public credential URL; no substitute or guessed verification URL is used.
+- Each credential includes issuer, domain, level, dates where visible, a detail dialog, and relevant portfolio project links. These associations describe related skills, not credential assessment evidence. The AMD issue date is not visible in the screenshot; its expiry is November 4, 2028.
+- Badge artwork is cropped from the supplied low-resolution screenshot where no original badge asset was available. Replace the PNG thumbnails in `badges_image/credentials/` with official high-resolution artwork if available; the IBM and Databricks assets are retained from V3.
+- Search by badge name, filter by issuer, domain or level, and reset filters. Credentials also appear in the Ctrl/Cmd+K site search. All badge cards are rendered in HTML for accessibility without JavaScript; JavaScript enables filtering and dialogs.
+- To update a badge, edit both its HTML card in the credential section and its matching `credentials` JSON entry in `portfolio-data`. Add individual Credly links only when confirmed. Review the dates and all previous project/award claims before publishing.
