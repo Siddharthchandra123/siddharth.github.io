@@ -71,6 +71,10 @@ function showProject(id) {
     section('Engineering concepts & trade-offs', p.engineeringFocus, 'concepts');
   }
   if (p.url) { const a = node('a','View repository ↗','primary dialog-cta'); a.href=p.url; a.target='_blank'; a.rel='noopener noreferrer'; content.append(a); }
+  if (p.id === 'voice') {
+    content.append(node('h3','Industry recognition'),node('p','AMD Developer featured this modular voice AI pipeline in a LinkedIn post.'));
+    const feature=node('a','Read the AMD Developer feature ↗','text-link');feature.href='#amd-developer-spotlight';feature.addEventListener('click',()=>detail.close());content.append(feature);
+  }
   openDialog(detail); detail.scrollTop = 0;
 }
 function showNote(id) {
@@ -83,6 +87,7 @@ $$('[data-project]').forEach(b => b.addEventListener('click',()=>showProject(b.d
 $$('[data-note]').forEach(b => b.addEventListener('click',()=>showNote(b.dataset.note)));
 $$('[data-certificate]').forEach(b => b.addEventListener('click',()=>{ $('#image-title').textContent = b.dataset.title; $('#preview-image').src=b.dataset.certificate; $('#preview-image').alt=b.dataset.title; $('#open-image').href=b.dataset.certificate; openDialog(imageDialog); }));
 const entries = [ ['Work','Projects','#work'],['Recognition','Achievements','#recognition'],['Credentials','Badges, certifications','#credentials'],['About','Education, skills','#about'],['Technical notes','Writing','#notes'],['Contact','Email, GitHub, LinkedIn','#contact'] ].map(([title,kind,hash])=>({title,kind,action:()=>{search.close(); location.hash=hash;}}));
+entries.unshift({title:'Featured by AMD Developer — Building a Voice AI Agent',kind:'Industry feature',keywords:'AMD LinkedIn spotlight recognition MI300X ROCm Whisper Qdrant vLLM Kokoro press media voice assistant',action:()=>{search.close();location.hash='#amd-developer-spotlight';document.getElementById('amd-developer-spotlight').scrollIntoView();}});
 data.projects.forEach(p=>entries.push({title:p.name,kind:p.category,keywords:`${p.description} ${p.tech.join(' ')} ${[...(p.highlights||[]), ...(p.engineeringFocus||[])].flat().join(' ')}`,action:()=>showProject(p.id)}));
 data.notes.forEach(n=>entries.push({title:n.title,kind:'Note',keywords:n.description,action:()=>showNote(n.id)}));
 

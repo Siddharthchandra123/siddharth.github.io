@@ -48,3 +48,11 @@ Open http://localhost:8000 in a browser. You can also open `index.html` directly
 - Badge artwork is cropped from the supplied low-resolution screenshot where no original badge asset was available. Replace the PNG thumbnails in `badges_image/credentials/` with official high-resolution artwork if available; the IBM and Databricks assets are retained from V3.
 - Search by badge name, filter by issuer, domain or level, and reset filters. Credentials also appear in the Ctrl/Cmd+K site search. All badge cards are rendered in HTML for accessibility without JavaScript; JavaScript enables filtering and dialogs.
 - To update a badge, edit both its HTML card in the credential section and its matching `credentials` JSON entry in `portfolio-data`. Add individual Credly links only when confirmed. Review the dates and all previous project/award claims before publishing.
+
+## V5 — AMD Developer industry spotlight
+
+- Adds the supplied AMD Developer LinkedIn feature screenshot directly below the AMD AI Engage award, a homepage link, and links from the Voice Agent project card and technical case study.
+- Includes an attributed quote, concise pipeline overview, full-size image viewer, and global search entry.
+- Original post: https://www.linkedin.com/feed/update/urn:li:ugcPost:7536456799789596673/
+- The content is based on the supplied screenshot, not an independently verified live LinkedIn page. No third-party LinkedIn embed or tracking scripts are added; the link opens the original post.
+- Existing 16 project records, 12 credentials and other sections are retained.
